@@ -1,0 +1,65 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables & secrets (keep any .env.example)
+.env
+.env.*
+!.env.example
+
+# Model weights & exported runtimes (large binaries)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.safetensors
+
+# Ultralytics & ML runtime outputs
+runs/
+.ultralytics/
+ultralytics_settings.json
+
+# Test / output video & audio recordings
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wav
+*.mp3
+
+# Local databases & logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Unzipped scratch / third-party drop folder
+additional/
+
+# React / Node frontend (for planned UI)
+node_modules/
+.vite/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
