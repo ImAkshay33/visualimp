@@ -1,0 +1,9 @@
+# Model files. Paths are relative to backend/.
+detector:
+  weights: weights/yolo11n.pt
+  # Restrict to class names (empty = all COCO classes). Example: [person, chair, couch, dining table]
+  classes: []
+tracker:                     # Phase 2
+  config: bytetrack.yaml
+depth:                       # Phase 2
+  model_id: depth-anything/Depth-Anything-V2-Small-hf

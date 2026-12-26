@@ -63,3 +63,15 @@ desktop.ini
 .idea/
 *.swp
 *.swo
+
+# ── indoor-spatial-assist project layout ──
+# Model weights folder: keep only its README
+backend/weights/*
+!backend/weights/README.md
+# Datasets and training runs (large)
+ml/datasets/*
+!ml/datasets/README.md
+ml/runs/
+# Raw evaluation outputs
+evaluation/results/raw/*
+!evaluation/results/raw/.gitkeep

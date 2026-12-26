@@ -1,0 +1,15 @@
+# Phase 1-2 (installed now)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+numpy>=1.26
+opencv-python>=4.9
+pydantic>=2.6
+pyyaml>=6.0
+ultralytics>=8.3        # YOLO11n (+ ByteTrack via model.track in Phase 2)
+torch>=2.2
+
+# Phase 2: depth
+# transformers>=4.45    # Depth Anything V2 Small
+
+# Phase 5: LLM
+# groq
